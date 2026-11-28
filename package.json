@@ -1,0 +1,39 @@
+{
+  "name": "attribution-check",
+  "version": "1.0.0",
+  "description": "Zero-dependency CLI to decode Google Consent Mode v2 (gcs/gcd), diagnose 15 Google Ads Data Manager API & Meta CAPI errors, validate offline conversion payloads with SHA-256 hashing, and scan URLs for attribution leaks.",
+  "type": "module",
+  "bin": {
+    "attribution-check": "./bin/attribution-check.mjs"
+  },
+  "files": [
+    "bin/",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test test/cli.test.mjs"
+  },
+  "keywords": [
+    "google-ads",
+    "data-manager-api",
+    "consent-mode-v2",
+    "server-side-gtm",
+    "meta-capi",
+    "offline-conversions",
+    "gclid",
+    "attribution",
+    "revops",
+    "mcp"
+  ],
+  "author": "Farhan Munshi <audit@attributionrepair.com> (https://attributionrepair.com)",
+  "license": "MIT",
+  "homepage": "https://attributionrepair.com/tools/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/farhanmunshi-ops/attribution-check.git"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

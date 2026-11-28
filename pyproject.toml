@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "attribution-check"
+version = "1.0.0"
+description = "Zero-dependency CLI to decode Google Consent Mode v2 (gcs/gcd), look up Google Ads Data Manager API & Meta CAPI errors, validate offline conversion payloads with SHA-256 hashing, and scan URLs for attribution leaks."
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [
+  {name = "Farhan Munshi", email = "audit@attributionrepair.com"}
+]
+keywords = ["google-ads", "data-manager-api", "consent-mode-v2", "server-side-gtm", "meta-capi", "offline-conversions", "attribution", "mcp"]
+classifiers = [
+  "Development Status :: 5 - Production/Stable",
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Topic :: Internet :: WWW/HTTP"
+]
+
+[project.urls]
+Homepage = "https://attributionrepair.com/tools/"
+Documentation = "https://attributionrepair.com/official/"
+Repository = "https://github.com/farhanmunshi-ops/attribution-check"
+
+[project.scripts]
+attribution-check = "attribution_check.cli:main"
